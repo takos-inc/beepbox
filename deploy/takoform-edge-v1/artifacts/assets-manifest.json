@@ -1,0 +1,190 @@
+{
+  "files": [
+    {
+      "path": "2_3/beepbox_editor.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/2_3/beepbox_editor.js",
+      "sha256": "45b965b7829117563ae055d3779bf411bd0c7218c8430fa51285f4b7ef53c6ba",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "2_3/beepbox_editor.min.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/2_3/beepbox_editor.min.js",
+      "sha256": "b11aaf7615c895ca9768e701f57e971b36107518099e9a6ce0ca1f20af83659b",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "2_3/beepbox_offline.html",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/2_3/beepbox_offline.html",
+      "sha256": "54e70461d5492078273843a3ad210d64cf7552b8edbfd351c8ffdd05b995cf54",
+      "mediaType": "text/html"
+    },
+    {
+      "path": "2_3/index.html",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/2_3/index.html",
+      "sha256": "a51168e33ea3208bf8ac9a9c3926979b2353a90eed943d84133ef2077cf64497",
+      "mediaType": "text/html"
+    },
+    {
+      "path": "3_0/beepbox_editor.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/3_0/beepbox_editor.js",
+      "sha256": "7d5dc78dc36b1e2129a40c3e11c390f3e548ab333434c3cb2c52d5580d597929",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "3_0/beepbox_editor.min.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/3_0/beepbox_editor.min.js",
+      "sha256": "d63e52f2cdf3a218712f521d76d548850d59e38df048ce5c10e9e03f94bea5db",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "3_0/beepbox_offline.html",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/3_0/beepbox_offline.html",
+      "sha256": "30910fb652b787cbfd180875aca2ccee328155a2d28de200a8656cb530bb904c",
+      "mediaType": "text/html"
+    },
+    {
+      "path": "3_0/index.html",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/3_0/index.html",
+      "sha256": "202404107107ec428ff6beb24789d9a60429133515463851ba0b37da9e683000",
+      "mediaType": "text/html"
+    },
+    {
+      "path": "3_0/player/beepbox_player.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/3_0/player/beepbox_player.js",
+      "sha256": "39de61648e37c443d84812a1f41bf21fb56ed5c22ab1d7c6050df5b6966c0646",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "3_0/player/beepbox_player.min.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/3_0/player/beepbox_player.min.js",
+      "sha256": "764b0073a548cc8dc5d673e6cb24b90818c2942145ebbd09e2ebaa99c808f97c",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "3_0/player/index.html",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/3_0/player/index.html",
+      "sha256": "9fff722ffb987e62b5bfb5a9094062a2274d534d9806b3b04abaebd8352588e0",
+      "mediaType": "text/html"
+    },
+    {
+      "path": "apple-touch-icon.png",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/apple-touch-icon.png",
+      "sha256": "2117f11fb3831aa40f0f91aa4a5e463a383c90571f1c87e78135a7af8a601da1",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "beepbox_editor.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/beepbox_editor.js",
+      "sha256": "2909676bdb6d3456a5ffd30c83e3b53a9919d7f8c1eb23f986da11f1b2c85335",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "beepbox_editor.min.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/beepbox_editor.min.js",
+      "sha256": "9d3f9088318bda59155dc2070e01c452bfab5c808756112e196730bc1138f601",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "beepbox_offline.html",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/beepbox_offline.html",
+      "sha256": "9441eeac11ab2c071aca896dd8ba07d3ae5b215a8ef31ada9519f612cabf6930",
+      "mediaType": "text/html"
+    },
+    {
+      "path": "beepbox_synth.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/beepbox_synth.js",
+      "sha256": "2a473f3b4da23445d246d8b8f2ec50a5fbb6f30498e40d916084fac452349e29",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "beepbox_synth.min.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/beepbox_synth.min.js",
+      "sha256": "579a472be1bbcaef32c415f1151f5b8b9b189876b33d780b522d8ae1a15ad666",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "browserconfig.xml",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/browserconfig.xml",
+      "sha256": "acf1cd50252b725d5275f241b50431d4989a1dfe88de3ac7ea9846678d530450",
+      "mediaType": "application/xml"
+    },
+    {
+      "path": "favicon.ico",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/favicon.ico",
+      "sha256": "9531c7764a99b1aeeb4ab4132b1b1c1a12ace10dd7418720667ee04287601a84",
+      "mediaType": "image/x-icon"
+    },
+    {
+      "path": "icon_32.png",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/icon_32.png",
+      "sha256": "6239268e33a1b2d1c03e5f191fa2c41a4993f32cdebdf457429216351afe387f",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "icon_maskable_192.png",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/icon_maskable_192.png",
+      "sha256": "8b0600ae6eae008a7d30f4e382e5e78094f3f16d60aa761fcad7513cd5e5cbe4",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "icon_shadow_192.png",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/icon_shadow_192.png",
+      "sha256": "9df504e6cb7a87daf2be4cd7ccc921772b8b387ecbd135b99c6873f64d3d098a",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "icon_windows_150.png",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/icon_windows_150.png",
+      "sha256": "28854108cf10acde11c3d5574bf71f0026cec817c611d74877200bc5dda5f5f0",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "index.html",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/index.html",
+      "sha256": "38d073bad2618d64193ad19192c78562612858b0f23a1aeec120c0d0dea7703c",
+      "mediaType": "text/html"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/manifest.webmanifest",
+      "sha256": "ad1ea056a840250a409d1a6bc2bfb71912fcfd9b45ddc2a5e3068e367d1e9c4f",
+      "mediaType": "application/manifest+json"
+    },
+    {
+      "path": "player/beepbox_player.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/player/beepbox_player.js",
+      "sha256": "6b12bcb555ea723f8a746f1fe1f9284bd6fca227d75c04aa2793ba05a24214dd",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "player/beepbox_player.min.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/player/beepbox_player.min.js",
+      "sha256": "a5e86022a1baaf205554c7f04174e11b59269b74cfa4f2ef74e3c0c20e27b2a8",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "player/index.html",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/player/index.html",
+      "sha256": "9fff722ffb987e62b5bfb5a9094062a2274d534d9806b3b04abaebd8352588e0",
+      "mediaType": "text/html"
+    },
+    {
+      "path": "robots.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/robots.txt",
+      "sha256": "ec8e1e779f3bdf15e7e83a9e3df364ae08dba8187ce6c0433e5d227817bbd59c",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "service_worker.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/service_worker.js",
+      "sha256": "ef3c999911441148a6004e277d23d4f44ec38a3a5932611bc1c1bc0ad0c6d2a5",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "synth_example.html",
+      "url": "https://raw.githubusercontent.com/takos-inc/beepbox/b8c4a6be81db1fed15b3ec7bfd0d37a418ff4e3c/deploy/takoform-edge-v1/artifacts/assets/synth_example.html",
+      "sha256": "68e94e1baaacaeb3635d347e133a12fb2eeac4f402315cb9a4718134e12bc3a1",
+      "mediaType": "text/html"
+    }
+  ]
+}
