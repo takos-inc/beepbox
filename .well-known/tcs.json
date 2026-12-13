@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "tcs.repo/v1",
+  "id": "beepbox",
+  "modulePath": "deploy/takoform-edge-v1",
+  "kind": "worker",
+  "surface": "service",
+  "provider": "edge",
+  "category": "media",
+  "tags": [
+    "media",
+    "music",
+    "synthesizer",
+    "chiptune",
+    "audio"
+  ],
+  "suggestedName": "beepbox",
+  "name": {
+    "ja": "BeepBox",
+    "en": "BeepBox"
+  },
+  "description": {
+    "ja": "ブラウザ上でチップチューンやインストゥルメンタル楽曲を直感的に作曲・再生できるオープンソースの音楽シンセサイザー＆シーケンサーです。WAV・MIDI・JSON 書き出しや URL 共有に対応します。",
+    "en": "An open-source browser-based instrumental and chiptune music synthesizer and multi-track pattern sequencer powered by Web Audio, supporting WAV, MIDI, and JSON export plus URL sharing."
+  },
+  "badge": {
+    "ja": "すぐ試せる",
+    "en": "Quick start"
+  },
+  "iconUrl": "website/icon_shadow_192.png"
+}

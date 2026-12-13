@@ -1,76 +1,33 @@
-# BeepBox
+# BeepBox (Takosumi / Takoform Edge)
 
-BeepBox is an online tool for sketching and sharing instrumental melodies.
-Try it out [here](https://www.beepbox.co)!
+Online instrumental and chiptune music synthesizer and multi-track pattern sequencer powered by the Web Audio API.
 
-All song data is packaged into the URL at the top of your browser. When you make
-changes to the song, the URL is updated to reflect your changes. When you are
-satisfied with your song, just copy and paste the URL to save and share your
-song!
+This repository packages the upstream [johnnesky/beepbox](https://github.com/johnnesky/beepbox) client-side web application built from source for one-click deployment on **Takosumi** and **Takoform Edge** using a **static-only `WorkerVersion`** (`handlers = []`, zero Worker code bundles, zero WfP scripts).
 
-BeepBox is a passion project, and will always be free to use. If you find it
-valuable and have the means, any gratuity via
-[PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=QZJTX9GRYEV9N&currency_code=USD)
-would be appreciated!
+## Upstream Attribution & License
 
-BeepBox is developed by [John Nesky](https://johnnesky.com/). This source code
-is available under the [MIT license](LICENSE.md).
+- **Upstream project**: [johnnesky/beepbox](https://github.com/johnnesky/beepbox)
+- **Upstream author**: John Nesky
+- **License**: `MIT` (see the upstream `LICENSE` file in this repository)
 
-## Synthesizer library
+## Deployment Architecture
 
-You can use BeepBox's synthesizer to play music in your own web app! See
-[the npm package](https://www.npmjs.com/package/beepbox) for more details.
+The OpenTofu module under [`deploy/takoform-edge-v1/`](deploy/takoform-edge-v1/) provisions a pure static-asset Edge Worker using `registry.opentofu.org/takos-inc/edge` (`v1.0.1`):
 
-## Compiling
+- `edge_module_worker.app`
+- `edge_static_asset_bundle.assets` (immutable `StaticAssetBundle/1.0.0` pinned by Git commit SHA and SHA-256 digest)
+- `edge_worker_version.app` (`handlers = []`, `run_worker_first = false`, `not_found_handling = "none"`, zero Worker scripts)
+- `edge_worker_deployment.app` (`weight = 10000`)
+- `edge_worker_endpoint.app`
 
-The code is written in TypeScript, which requires Node & npm so
-[install those first](https://nodejs.org/en/download). To contribute changes,
-you'll also need [git](https://github.com/git-guides/install-git). Then to build
-this project, open the command line and run:
+## Build Notes
 
+Built from upstream TypeScript source via `npm install --include=dev && npm run build` (`build-synth`, `build-player`, `build-editor`). Source maps (`.map`) and App Engine deployment config (`app.yaml`) were omitted; the full editor, embedded player, offline build, and legacy `2_3`/`3_0` routes referenced by `service_worker.js` are preserved.
+
+## Validation
+
+```sh
+cd deploy/takoform-edge-v1
+tofu init -backend=false
+tofu validate
 ```
-git clone https://github.com/johnnesky/beepbox.git
-cd beepbox
-npm install
-npm run build
-```
-
-## Code
-
-The code is divided into several folders.
-
-The [synth/](synth) folder has just the code you need to be able to play BeepBox
-songs out loud, and you could use this code in your own projects, like a web
-game. After compiling the synth code, open website/synth_example.html to see a
-demo using it. To rebuild just the synth code, run:
-
-```
-npm run build-synth
-```
-
-The [editor/](editor) folder has additional code to display the online song
-editor interface. After compiling the editor code, open website/index.html to
-see the editor interface. To rebuild just the editor code, run:
-
-```
-npm run build-editor
-```
-
-The [player/](player) folder has a miniature song player interface for embedding
-on other sites. To rebuild just the player code, run:
-
-```
-npm run build-player
-```
-
-The [website/](website) folder contains index.html files to view the interfaces.
-The build process outputs JavaScript files into this folder.
-
-## Dependencies
-
-Most of the dependencies are listed in [package.json](package.json), although
-I'd like to note that BeepBox also has an indirect, optional dependency on
-[lamejs](https://www.npmjs.com/package/lamejs) via
-[jsdelivr](https://www.jsdelivr.com/) for exporting .mp3 files. If the user
-attempts to export an .mp3 file, BeepBox will direct the browser to download
-that dependency on demand.
